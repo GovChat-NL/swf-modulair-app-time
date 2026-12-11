@@ -8,18 +8,20 @@
 The trial app of the modular GovChat. It gives the assistant five tools for dates and
 times. Thus the assistant knows the date of today and can calculate with dates.
 
-The app is small on purpose. It is the example of an app: the full app is one file,
+The app is small, because it is also the example of an app: the full app is one file,
 `app.yaml`.
 
 The server is [`mcp-time`](https://github.com/TheoBrigitte/mcp-time), a small community
-project. It is here to test the procedure. It is not a product decision.
+project. It is an MCP server: a server that gives tools to the assistant. It is here to
+test the procedure. It is not a product decision.
 
-This is one of four repositories that belong together:
+This is one of five repositories that belong together:
 
 | Repository | Function |
 |---|---|
 | [`swf-modulair-kern`](https://github.com/GovChat-NL/swf-modulair-kern) | The basic chat. |
 | **`swf-modulair-app-time`** | The trial app, and the example of an app (this repository). |
+| [`swf-modulair-gateway-litellm`](https://github.com/GovChat-NL/swf-modulair-gateway-litellm) | The LiteLLM gateway (optional), and the example of a gateway. |
 | [`swf-modulair-manager`](https://github.com/GovChat-NL/swf-modulair-manager) | The `govchat` command, and the rules for an app. |
 | [`swf-modulair-deploy-template`](https://github.com/GovChat-NL/swf-modulair-deploy-template) | The start point for the deploy repository of an organisation. |
 
